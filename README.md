@@ -210,11 +210,12 @@ Postman and Open Collection request collections.
 - [Workday Absence Management Accruals Time Off API](https://apis.io/collections/workday-tracking-system/postman-workday-tracking-system-time-off-api/)
 - …and 4 more published on APIs.io
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Workday Tracking System — jsonschema rules](https://apis.io/rules/workday-tracking-system/workday-tracking-system-jsonschema-spectral-rules/)
+- [Workday Tracking System API Rules](https://apis.io/rules/workday-tracking-system/workday-tracking-system-rules/)
 - [Workday Tracking System API Rules](https://apis.io/rules/workday-tracking-system/workday-tracking-system-spectral-rules/)
 
 #### Security (3)
@@ -250,28 +251,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://workday.com)
 - [Documentation](https://docs.workday.com)
 - [Getting started](https://developer.workday.com/getting-started)
-- [Pricing](https://www.workday.com/en-us/pricing.html)
-- [Support](https://www.workday.com/en-us/company/latest/customer-support.html)
 - [Blog](https://blog.workday.com)
-- [Terms of service](https://www.workday.com/en-us/terms-of-service.html)
 - [Privacy policy](https://www.workday.com/en-us/privacy.html)
 - [GitHub](https://github.com/Workday)
 - [Status](https://status.workday.com)
 
 ## API Evangelist rating
 
-**Kin Score 36.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 29.3 |
+| Contract quality | 33.9 |
 | Contract governance | 13.6 |
-| Operational transparency | 34.2 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 39.3 |
-| Access clarity | 36.8 |
+| Access clarity | 38.3 |
 
-**Agent readiness 19.8** — agent-aware
+**Agent readiness 25.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -281,8 +279,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -294,8 +292,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 25.5** — Employment & Payroll
+**Regulatory alignment 19.6** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/workday-tracking-system/](https://apis.io/providers/workday-tracking-system/).
 
